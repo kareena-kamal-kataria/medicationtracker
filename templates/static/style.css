@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    max-width: 900px;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.table{
+    margin-top: 20px;
+}
+
+h2{
+    font-weight: 600;
+}
+
+input, select{
+    border-radius: 6px !important;
+}
+
+button{
+    border-radius: 6px !important;
+}
+
+.btn-success{
+    padding: 5px 12px;
+}
